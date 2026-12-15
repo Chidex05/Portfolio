@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Chidirim</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="stylesheet/contact.css">
+
+</head>
+<body>
+  <nav>
+    <a class="logo" href="index.html"><span>C</span> Chidirim</a>
+
+    <button class="menu-toggle" type="button"
+        aria-label="Open navigation" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <div class="links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="service.html">Services</a>
+    </div>
+
+    <a class="talk" href="contact.html">Let's Talk →</a>
+</nav>
+
+<main class="contact">
+  <section>
+    <p class="label">CONTACT</p>
+    <h1>Let's talk<span class="mint">.</span></h1>
+    <p class="intro">Have a project in mind, or a role I might fit? Send me a message.</p>
+      <a class="info" href="mailto:chidirimugc@gmail.com">
+        <i class="fa-solid fa-envelope"></i>
+        <div><small>EMAIL: </small>chidirimugc@gmail.com</div>
+        <span>↗</span>
+      </a>
+      <a class="info" href="https://wa.me/2348081646171">
+        <i class="fa-brands fa-whatsapp"></i>
+        <div><small>WHATSAPP: </small>+234 808 164 6171</div>
+        <span>↗</span>
+      </a>
+      <a class="info" href="https://github.com/Chidex05">
+        <i class="fa-brands fa-github"></i>
+        <div><small>GITHUB: </small>Chidex05</div>
+        <span>↗</span>
+      </a>
+      <p class="place"><i class="fa-solid fa-location-dot"></i> Aba, Nigeria · Available for remote work</p>
+  </section>
+
+  
+<form action="https://formspree.io/f/mrbdaypo" method="POST">
+
+    <label for="name">Your Name</label>
+    <input
+        id="name"
+        type="text"
+        name="name"
+        placeholder="Your full name"
+        required
+    >
+
+    <label for="email">Your Email</label>
+    <input
+        id="email"
+        type="email"
+        name="email"
+        placeholder="you@example.com"
+        required
+    >
+
+    <label for="need">What do you need built?</label>
+    <select id="need" name="need">
+        <option>Business website</option>
+        <option>Web app or tool</option>
+        <option>Portfolio website</option>
+        <option>Website redesign</option>
+        <option>Job or role opportunity</option>
+    </select>
+
+    <label for="message">Your Message</label>
+    <textarea
+        id="message"
+        name="message"
+        rows="5"
+        placeholder="Tell me about your project or role"
+        required
+    ></textarea>
+
+    <button type="submit">Send Message ↗</button>
+
+</form>
+
+</main>
+
+<footer>© 2026 Chidirim Udeh</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
